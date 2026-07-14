@@ -923,17 +923,15 @@ const Transactions = () => {
 
 
                                     <span>
+    {" • "}
 
-                                        {" • "}
+    {
+        item.status === "active"
+            ? "Complete"
+            : (item.status || "Pending")
+    }
 
-                                        {
-                                            item.status
-                                            ||
-                                            "Pending"
-                                        }
-
-
-                                    </span>
+</span>
 
 
 
